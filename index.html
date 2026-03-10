@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Primer Sitio Web</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Mi Primer Sitio Web</h1>
+        <p>Bienvenido a mi página personal</p>
+    </header>
+
+    <section>
+        <h2>Sobre mí</h2>
+        <p>Hola, mi nombre es Juan. Soy estudiante y estoy aprendiendo desarrollo web.</p>
+
+        <img src="https://via.placeholder.com/200" alt="Mi foto">
+    </section>
+
+    <section>
+        <h2>Mis Redes Sociales</h2>
+
+        <a href="https://facebook.com" target="_blank">Facebook</a><br>
+        <a href="https://instagram.com" target="_blank">Instagram</a><br>
+        <a href="https://twitter.com" target="_blank">Twitter</a>
+
+    </section>
+
+    <section>
+        <h2>Mis hobbies</h2>
+
+        <ul>
+            <li>Jugar videojuegos</li>
+            <li>Escuchar música</li>
+            <li>Programar</li>
+            <li>Ver películas</li>
+        </ul>
+
+    </section>
+
+    <section>
+        <h2>Tareas prioritarias</h2>
+
+        <ol>
+            <li>Estudiar programación</li>
+            <li>Hacer ejercicios</li>
+            <li>Leer</li>
+            <li>Practicar inglés</li>
+        </ol>
+
+    </section>
+
+    <section>
+        <h2>Horario semanal</h2>
+
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Día</th>
+                    <th>Actividad</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Lunes</td>
+                    <td>Estudiar</td>
+                </tr>
+
+                <tr>
+                    <td>Martes</td>
+                    <td>Ir al gimnasio</td>
+                </tr>
+
+                <tr>
+                    <td>Miércoles</td>
+                    <td>Programar</td>
+                </tr>
+
+                <tr>
+                    <td>Jueves</td>
+                    <td>Hacer tareas</td>
+                </tr>
+
+                <tr>
+                    <td>Viernes</td>
+                    <td>Descansar</td>
+                </tr>
+            </tbody>
+
+        </table>
+
+    </section>
+
+    <section>
+        <h2>Formulario de contacto</h2>
+
+        <form id="formulario">
+
+            <label>Nombre:</label><br>
+            <input type="text" id="nombre"><br><br>
+
+            <label>Correo electrónico:</label><br>
+            <input type="email" id="correo"><br><br>
+
+            <label>Motivo de contacto:</label><br>
+            <textarea id="mensaje"></textarea><br><br>
+
+            <button type="submit">Enviar</button>
+
+        </form>
+
+        <p id="resultado"></p>
+
+    </section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
